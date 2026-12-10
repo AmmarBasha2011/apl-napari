@@ -3,7 +3,7 @@
  "package": "napari",
  "version": "1.0.0",
  "title": "مكتبة napari للغة APL",
- "description": "مكتبة napari للغة APL. كلمات عربية للغة APL تلف حزمة napari.",
+ "description": "عارض مصفوفات متعددة الأبعاد للصور بأسماء عربية: الطبقات والمكونات والإضافات.",
  "entry": "napari_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
